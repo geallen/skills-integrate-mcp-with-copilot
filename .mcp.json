@@ -1,0 +1,11 @@
+{
+	"mcpServers": {
+		"gamze": {
+			"type": "http",
+			"url": "https://api.githubcopilot.com/mcp/",
+			"tools": [
+				"*"
+			]
+		}
+	}
+}
